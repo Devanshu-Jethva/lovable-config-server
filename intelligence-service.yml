@@ -17,6 +17,7 @@ spring:
       genai:
         api-key: ${GEMINI_API_KEY}
         chat:
+          # model: gemini-3.8-flash
           model: gemini-4-hydrogen
           temperature: 0.0
           thinking-level: LOW
