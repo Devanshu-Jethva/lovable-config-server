@@ -82,6 +82,9 @@ eureka:
 jwt:
   secretKey: ${JWT_SECRET}
 
+panel-url:
+  admin: ${FRONTEND_URL}
+
 app:
   frontend:
     url: ${FRONTEND_URL}

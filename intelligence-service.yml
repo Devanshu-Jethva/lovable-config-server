@@ -33,8 +33,18 @@ spring:
     password: ${DB_PASSWORD}
 
 ai:
-  openai:
-    api-key: ${AI_API_KEY}
-  chat:
-    options:
-      model: google/gemini-3-flash-preview
+  # openai:
+  #   api-key: ${AI_API_KEY}
+  # chat:
+  #   options:
+  #     model: google/gemini-3-flash-preview
+  model:
+    chat: google-genai
+  google:
+    genai:
+      api-key: ${GEMINI_API_KEY}
+      chat:
+        # model: gemini-3.8-flash
+        model: gemini-4-hydrogen
+        temperature: 0.0
+        thinking-level: LOW

@@ -23,7 +23,7 @@ spring:
       on-profile: k8s
   datasource:
     url: jdbc:postgresql://pgvector.lovable-core.svc.cluster.local:5432/account_db
-    username: ${DB_PASSWORD:account_user}
+    username: account_user
     password: ${DB_PASSWORD}
 
 stripe:
